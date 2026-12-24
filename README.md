@@ -139,7 +139,7 @@ Timed experiments will be repeated at least five times, with mean and standard d
 
 ## Course
 
-Parallel and Distributed Computing
+Parallel and Distributed System
 
 ## Project Status
 
