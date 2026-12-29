@@ -2,7 +2,7 @@
 
 ## Use of AI Tools
 
-Generative AI tools, including ChatGPT, were used as supporting tools during the development and documentation of this project.
+Generative AI tools, including ChatGPT, and Gemini Helium (at low/medium thinking level) were used as supporting tools during the development and documentation of this project.
 
 AI assistance was used for:
 - Understanding and clarifying parallel computing concepts, including OpenMP and CUDA.
