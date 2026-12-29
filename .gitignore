@@ -83,3 +83,4 @@ cuda/mining_cuda
 build/
 
 !results/benchmark.csv
+!results/*.csv
